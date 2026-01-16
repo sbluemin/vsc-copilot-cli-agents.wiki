@@ -37,4 +37,4 @@ After installation, you can verify that everything is working correctly:
 
 - Learn about [[Chat Participants]]
 - Explore [[Slash Commands]]
-- Configure your [[Configuration|settings]]
+- Configure your [[Configuration]]

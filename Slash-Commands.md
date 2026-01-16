@@ -1,6 +1,6 @@
 # Slash Commands
 
-Each [[Chat Participants|chat participant]] supports the following slash commands.
+Each [[Chat Participants]] supports the following slash commands.
 
 ## /doctor
 
