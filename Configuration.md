@@ -35,7 +35,7 @@ Configure which tools each agent can use.
 **Default tools:**
 - `google_web_search`
 - `web_fetch`
-- `run_in_shell_command`
+- `run_shell_command`
 
 ## How to Configure
 
@@ -50,7 +50,7 @@ Or edit your `settings.json` directly:
   "copilot-cli-agents.gemini.model": "gemini-2.5-pro",
   "copilot-cli-agents.claude.model": "claude-sonnet-4-20250514",
   "copilot-cli-agents.claude.allowedTools": ["WebSearch", "WebFetch", "Bash"],
-  "copilot-cli-agents.gemini.allowedTools": ["google_web_search", "web_fetch", "run_in_shell_command"]
+  "copilot-cli-agents.gemini.allowedTools": ["google_web_search", "web_fetch", "run_shell_command"]
 }
 ```
 
