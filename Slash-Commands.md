@@ -61,10 +61,11 @@ Pass Custom Agent mode instructions to CLI, enabling you to leverage GitHub Copi
 **Usage:**
 ```
 @gemini /passAgent <agent-name>
-@claude /passAgent <agent-name>
 ```
 
-This allows you to use GitHub Copilot's Custom Agent definitions with the power of Gemini or Claude models.
+**Note:** This command is only available for `@gemini`. Claude has built-in agent support and does not require explicit agent passing.
+
+This allows you to use GitHub Copilot's Custom Agent definitions with the power of Gemini models.
 
 ![PassAgent Command](docs/passAgent.gif)
 
