@@ -10,6 +10,7 @@ Check CLI installation status and verify it's working properly.
 ```
 @gemini /doctor
 @claude /doctor
+@codex /doctor
 ```
 
 ![Doctor Command](docs/doctor.gif)
@@ -24,6 +25,7 @@ Display the current chat session ID for resuming conversations.
 ```
 @gemini /session
 @claude /session
+@codex /session
 ```
 
 This is useful when you want to:
@@ -43,6 +45,7 @@ Open an interactive CLI terminal with the current session, allowing you to conti
 ```
 @gemini /handoff
 @claude /handoff
+@codex /handoff
 ```
 
 **When to use:**

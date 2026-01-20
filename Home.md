@@ -16,6 +16,7 @@ On the other hand, pure models like Gemini and Claude (such as Sonnet 4.5 with i
 
 - **@gemini**: Google Gemini AI Assistant integration
 - **@claude**: Anthropic Claude AI Assistant integration
+- **@codex**: OpenAI Codex AI Assistant integration
 - **Slash Commands**: `/doctor`, `/session`, `/handoff`, `/passAgent`
 - **Scaffold Command**: Create recommended project structure
 - **Configurable Models & Tools**: Fine-tune each agent's behavior

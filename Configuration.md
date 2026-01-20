@@ -10,47 +10,51 @@ Select the underlying model for each agent.
 
 ### Available Settings
 
-| Setting | Description |
-|---------|-------------|
-| `copilot-cli-agents.gemini.model` | Select the Gemini model to use |
-| `copilot-cli-agents.claude.model` | Select the Claude model to use |
+| Setting | Description | Options |
+|---------|-------------|----------|
+| `CCA.gemini.model` | Select the Gemini model | `gemini-3-pro-preview`, `gemini-3-flash-preview`, `gemini-2.5-pro`, `gemini-2.5-flash` |
+| `CCA.claude.model` | Select the Claude model | `haiku`, `sonnet`, `opus` |
+| `CCA.codex.model` | Select the Codex model | `gpt-5.2-codex`, `gpt-5.1-codex-max`, `gpt-5.1-codex-mini`, `gpt-5.2` |
 
-## Allowed Tools Configuration
+## Codex Reasoning Effort
 
-Configure which tools each agent can use.
+Configure the reasoning effort level for Codex CLI.
 
-### Claude Allowed Tools
+**Setting:** `CCA.codex.reasoningEffort`
 
-**Setting:** `copilot-cli-agents.claude.allowedTools`
+**Options:**
+- `low` (default)
+- `medium`
+- `high`
+- `extra-high`
 
-**Default tools:**
-- `WebSearch`
-- `WebFetch`
-- `Bash`
+## Web Search Configuration
 
-### Gemini Allowed Tools
+Enable or disable web search capability for each agent.
 
-**Setting:** `copilot-cli-agents.gemini.allowedTools`
-
-**Default tools:**
-- `google_web_search`
-- `web_fetch`
-- `run_shell_command`
+| Setting | Description | Default |
+|---------|-------------|----------|
+| `CCA.gemini.useWebSearch` | Enable web search for Gemini | `false` |
+| `CCA.claude.useWebSearch` | Enable web search for Claude | `false` |
+| `CCA.codex.useWebSearch` | Enable web search for Codex | `false` |
 
 ## How to Configure
 
 1. Open VS Code Settings (Ctrl+,)
-2. Search for "Copilot CLI Agents"
+2. Search for "CCA" or "Copilot CLI Agents"
 3. Modify the desired settings
 
 Or edit your `settings.json` directly:
 
 ```json
 {
-  "copilot-cli-agents.gemini.model": "gemini-2.5-pro",
-  "copilot-cli-agents.claude.model": "claude-sonnet-4-20250514",
-  "copilot-cli-agents.claude.allowedTools": ["WebSearch", "WebFetch", "Bash"],
-  "copilot-cli-agents.gemini.allowedTools": ["google_web_search", "web_fetch", "run_shell_command"]
+  "CCA.gemini.model": "gemini-3-flash-preview",
+  "CCA.claude.model": "haiku",
+  "CCA.codex.model": "gpt-5.2-codex",
+  "CCA.codex.reasoningEffort": "low",
+  "CCA.gemini.useWebSearch": false,
+  "CCA.claude.useWebSearch": false,
+  "CCA.codex.useWebSearch": false
 }
 ```
 

@@ -16,6 +16,12 @@ Before using this extension, you need to install and authenticate with the respe
 2. Follow the installation instructions
 3. Complete the authentication process
 
+### Codex CLI
+
+1. Visit [Codex CLI GitHub](https://github.com/openai/codex)
+2. Follow the installation instructions
+3. Complete the authentication process with `codex login`
+
 ## Extension Installation
 
 1. Open VS Code
@@ -28,7 +34,7 @@ Before using this extension, you need to install and authenticate with the respe
 After installation, you can verify that everything is working correctly:
 
 1. Open GitHub Copilot Chat in VS Code
-2. Type `@gemini /doctor` or `@claude /doctor`
+2. Type `@gemini /doctor`, `@claude /doctor`, or `@codex /doctor`
 3. Check the CLI installation status
 
 ![Doctor Command](docs/doctor.gif)

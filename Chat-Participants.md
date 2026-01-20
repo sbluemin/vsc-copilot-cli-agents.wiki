@@ -20,7 +20,16 @@ Anthropic Claude AI Assistant integration.
 @claude <your query here>
 ```
 
-> **Note**: Since Gemini and Claude are used directly as CLIs, Copilot's request processing is not used.
+## @codex
+
+OpenAI Codex AI Assistant integration.
+
+**Usage:**
+```
+@codex <your query here>
+```
+
+> **Note**: Since Gemini, Claude, and Codex are used directly as CLIs, Copilot's request processing is not used.
 
 ## How It Works
 
